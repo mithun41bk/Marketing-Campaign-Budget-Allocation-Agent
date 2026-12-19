@@ -1,0 +1,9 @@
+# Local secrets
+.env
+
+# Runtime caches & logs
+code/cache/
+code/traces.jsonl
+__pycache__/
+*.pyc
+.venv/
